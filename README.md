@@ -74,8 +74,14 @@ open /Applications/SaentisShot.app
 
 ## Erste Schritte
 
-- **Druck-Taste** drücken (Mac: `Cmd`+`Shift`+`2`). Unten rechts erscheint die
-  Auswahl der vier Aufnahmearten – Maus oder Tasten `1`–`4`.
+- **Druck-Taste** drücken (Mac: `Cmd`+`Shift`+`2`). Der Bildschirm steht still,
+  und was unter dem Mauszeiger liegt – ein Fenster, ein Kasten, ein Feld –, ist
+  schon umrahmt: Ein Klick übernimmt es, mit gedrückter Maustaste ziehst du
+  selbst einen Bereich auf, `Enter` nimmt den ganzen Monitor. Danach
+  **«Aufnehmen»**.
+- Lieber zuerst die Auswahl der vier Aufnahmearten (Tasten `1`–`4`)?
+  *Einstellungen → Aufnahme → Beim Drücken*. Wer SäntisShot vor 2.1.0
+  eingerichtet hat, behält sie ohnehin.
 - **Beim ersten Öffnen** fragt das System einmal, ob SäntisShot Bildschirmfotos
   machen darf (nicht unter Mint): **«Allow»**, **«Erlauben»** bzw. **«OK»**.
   Dort steht «jederzeit» – SäntisShot nimmt aber nur auf, wenn du es auslöst.
@@ -244,8 +250,13 @@ open /Applications/SaentisShot.app
 
 ## First steps
 
-- Press the **Print key** (Mac: `Cmd`+`Shift`+`2`). A chooser with the four
-  capture types appears at the bottom right – mouse or keys `1`–`4`.
+- Press the **Print key** (Mac: `Cmd`+`Shift`+`2`). The screen freezes, and
+  whatever is under the mouse pointer – a window, a box, a pane – is already
+  framed: a click takes it, hold the mouse button and drag to draw your own
+  region, `Enter` takes the whole monitor. Then click **“Capture”**.
+- Prefer the chooser with the four capture types (keys `1`–`4`) first?
+  *Settings → Capture → When pressed*. If you set up SäntisShot before 2.1.0, you
+  keep it anyway.
 - **The first time you open it**, the system asks once whether SäntisShot may
   take screenshots (not on Mint): click **"Allow"** or **"OK"**. It says "at any
   time" – but SäntisShot only captures when you trigger it.
