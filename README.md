@@ -79,9 +79,9 @@ open /Applications/SaentisShot.app
   schon umrahmt: Ein Klick übernimmt es, mit gedrückter Maustaste ziehst du
   selbst einen Bereich auf, `Enter` nimmt den ganzen Monitor. Danach
   **«Aufnehmen»**.
-- Lieber zuerst die Auswahl der vier Aufnahmearten (Tasten `1`–`4`)?
-  *Einstellungen → Aufnahme → Beim Drücken*. Wer SäntisShot vor 2.1.0
-  eingerichtet hat, behält sie ohnehin.
+- Lieber gleich das **aktive Fenster** oder den ganzen **Monitor**? Beides
+  steht in der Leiste unten in der Mitte (Tasten `A` und `M`). Alle vier
+  Aufnahmearten einzeln gibt es im Menü am Symbol neben der Uhr.
 - **Beim ersten Öffnen** fragt das System einmal, ob SäntisShot Bildschirmfotos
   machen darf (nicht unter Mint): **«Allow»**, **«Erlauben»** bzw. **«OK»**.
   Dort steht «jederzeit» – SäntisShot nimmt aber nur auf, wenn du es auslöst.
@@ -129,6 +129,9 @@ curl -fsSL https://github.com/tesseract-ocr/tessdata/raw/main/deu.traineddata -o
 - **Scrolling-Aufnahme: Die Seite scrollt nicht weiter:** Den Mauszeiger an eine
   andere Stelle der Seite setzen. Manche Seiten halten das Mausrad fest,
   solange der Zeiger über einem bestimmten Kasten liegt.
+- **Scrolling-Aufnahme: eine schraffierte Linie im Bild:** Dort fehlt ein
+  Stück, meist wurde zu schnell gescrollt. Gleichmässig und etwas langsamer
+  scrollen; zwei Felder nebeneinander lassen sich nacheinander scrollen.
 - **Pop!_OS: «Bereich» nimmt den ganzen Bildschirm:** In COSMICs Leiste beim
   ersten Mal links die Auswahl anklicken – COSMIC merkt sich das.
 - **«… nicht Sandbox-geschützt durchgeführt …»** beim Installieren: nur ein
@@ -254,9 +257,9 @@ open /Applications/SaentisShot.app
   whatever is under the mouse pointer – a window, a box, a pane – is already
   framed: a click takes it, hold the mouse button and drag to draw your own
   region, `Enter` takes the whole monitor. Then click **“Capture”**.
-- Prefer the chooser with the four capture types (keys `1`–`4`) first?
-  *Settings → Capture → When pressed*. If you set up SäntisShot before 2.1.0, you
-  keep it anyway.
+- Want the **active window** or the whole **monitor** right away? Both are in
+  the bar at the bottom centre (keys `A` and `M`). All four capture types on
+  their own are in the menu of the icon next to the clock.
 - **The first time you open it**, the system asks once whether SäntisShot may
   take screenshots (not on Mint): click **"Allow"** or **"OK"**. It says "at any
   time" – but SäntisShot only captures when you trigger it.
@@ -304,6 +307,9 @@ curl -fsSL https://github.com/tesseract-ocr/tessdata/raw/main/deu.traineddata -o
 - **Scrolling capture: the page stops scrolling:** put the pointer on another
   spot of the page. Some pages hold on to the mouse wheel while the pointer is
   over a certain box.
+- **Scrolling capture: a hatched line in the image:** a piece is missing
+  there, usually because of scrolling too fast. Scroll evenly and a little
+  slower; two panes side by side can be scrolled one after the other.
 - **Pop!_OS: "Region" captures the whole screen:** in COSMIC's bar, click the
   selection on the left the first time – COSMIC remembers it.
 - **"… performed unsandboxed …"** while installing: only a notice, the
