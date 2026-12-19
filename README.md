@@ -87,6 +87,11 @@ open /Applications/SaentisShot.app
   Dort steht «jederzeit» – SäntisShot nimmt aber nur auf, wenn du es auslöst.
 - Das Bild liegt danach in der Zwischenablage; ein Klick auf die Vorschau öffnet
   den Editor. SäntisShot läuft im Hintergrund weiter (Symbol neben der Uhr).
+- **Drucken:** im Editor *Datei → «Drucken …»* (`Strg`+`P`, Mac `Cmd`+`P`).
+  Breite Bilder kommen quer aufs Blatt, lange Scrolling-Aufnahmen über mehrere
+  Seiten. Auf dem Mac fragt das System beim ersten Drucken, ob SäntisShot nach
+  Geräten im lokalen Netzwerk suchen darf – das ist die Druckersuche des
+  Druckdialogs.
 
 ## Texterkennung (OCR) einrichten
 
@@ -140,8 +145,9 @@ curl -fsSL https://github.com/tesseract-ocr/tessdata/raw/main/deu.traineddata -o
 ## Updates und Deinstallieren
 
 SäntisShot meldet neue Versionen in der App und installiert sie erst auf
-Knopfdruck, nach Prüfung der Echtheit (SHA-256). Das ist sein einziger
-Netzwerkzugriff; abschaltbar in den Einstellungen.
+Knopfdruck, nach Prüfung der Echtheit (SHA-256). Das ist der einzige
+Netzwerkzugriff, den SäntisShot von sich aus macht; abschaltbar in den
+Einstellungen.
 
 Entfernen: `sudo apt remove saentis-shot` (Mint, Ubuntu, Pop!_OS),
 `sudo pacman -R saentisshot-bin` (CachyOS), Mac: App in den Papierkorb. Die
@@ -265,6 +271,11 @@ open /Applications/SaentisShot.app
   time" – but SäntisShot only captures when you trigger it.
 - The image is then in your clipboard; a click on the preview opens the editor.
   SäntisShot keeps running in the background (icon next to the clock).
+- **Printing:** in the editor, *File → “Print …”* (`Ctrl`+`P`, Mac `Cmd`+`P`).
+  Wide images go onto a landscape sheet, long scrolling captures over several
+  pages. On a Mac, the system asks the first time you print whether SäntisShot
+  may look for devices on your local network – that is the print dialog
+  searching for printers.
 
 ## Setting up text recognition (OCR)
 
@@ -318,8 +329,9 @@ curl -fsSL https://github.com/tesseract-ocr/tessdata/raw/main/deu.traineddata -o
 ## Updates and uninstalling
 
 SäntisShot shows new versions in the app and installs them only when you press
-the button, after checking their authenticity (SHA-256). This is its only
-network access; it can be switched off in the settings.
+the button, after checking their authenticity (SHA-256). This is the only
+network access SäntisShot makes on its own; it can be switched off in the
+settings.
 
 Remove: `sudo apt remove saentis-shot` (Mint, Ubuntu, Pop!_OS),
 `sudo pacman -R saentisshot-bin` (CachyOS), Mac: drag the app to the Bin. Your

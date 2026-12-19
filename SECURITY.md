@@ -18,7 +18,9 @@ in der Regel innerhalb von 7 Tagen.
 
 - **Lokal.** Bildverarbeitung, Historie und OCR laufen vollständig auf dem
   Gerät. Der einzige Netzwerkaufruf ist der Update-Check gegen die GitHub-API
-  (in den Einstellungen abschaltbar).
+  (in den Einstellungen abschaltbar). Beim Drucken sucht der Druckdialog des
+  Systems nach Druckern im lokalen Netzwerk und gibt das Bild an den Drucker,
+  den du wählst; macOS fragt dafür beim ersten Mal um Erlaubnis.
 - **Keine Telemetrie, keine Analytics, keine Nutzerkonten.**
 - **Aufnahmen sind privat.** Screenshots, Projektdaten, Vorschaubilder,
   Zwischendateien und die Protokolldatei werden mit Dateirechten 0600 in
@@ -68,7 +70,9 @@ an acknowledgement within 7 days.
   recognition (OCR) run entirely locally.
 - **One network request only.** The app checks the GitHub releases for a newer
   version. It can be switched off in the settings. Nothing else leaves the
-  device — no telemetry, no analytics, no user accounts.
+  device — no telemetry, no analytics, no user accounts. When you print, the
+  system's print dialog looks for printers on the local network and hands the
+  image to the printer you choose; macOS asks for permission the first time.
 - **Updates are verified.** Downloads are restricted to this repository's
   release files and checked against the size and SHA-256 digest published with
   the release. The app never installs on its own, only after a click – on Linux
