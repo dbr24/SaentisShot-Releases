@@ -2,7 +2,8 @@
 
 ## Unterstützte Versionen
 
-Sicherheitsupdates gibt es für die jeweils aktuelle Minor-Version.
+Sicherheitsupdates gibt es für die jeweils neueste Veröffentlichung – die App
+meldet sie von selbst.
 
 ## Schwachstelle melden
 
@@ -27,6 +28,11 @@ in der Regel innerhalb von 7 Tagen.
   Verzeichnissen mit 0700 abgelegt – andere Nutzer desselben Rechners können
   sie nicht lesen. Was du mit «Exportieren …» bewusst herausgibst, bekommt die
   Rechte, die dein System neuen Dateien gibt.
+- **Verdecktes bleibt verdeckt.** Was du im Editor verpixelst, weichzeichnest
+  oder schwärzt, wird beim Speichern fest ins Bild geschrieben; auch in der
+  bearbeitbaren Fassung steht es dann nicht mehr. Hattest du die Aufnahme schon
+  vorher gespeichert, bleibt die Fassung davor noch als Vorversion auf deinem
+  Rechner (*Einstellungen → Speichern → «Aufräumen»* entfernt sie).
 - **Fehlerberichte gehen nur in die Zwischenablage.** Der Knopf «Bericht
   kopieren» an einer Fehlermeldung sammelt Version, Umgebung und die letzten
   Protokollzeilen erst beim Klick. Gesendet wird nichts; was du damit machst,
@@ -52,7 +58,8 @@ in der Regel innerhalb von 7 Tagen.
 
 ## Supported versions
 
-Security updates are provided for the current minor version.
+Security updates are provided for the latest release – the app announces it by
+itself.
 
 ## Reporting a vulnerability
 
@@ -83,6 +90,11 @@ an acknowledgement within 7 days.
   with `0700`. On machines with several user accounts nobody else can read
   them. What you deliberately hand out with “Export …” gets the mode your system
   gives new files.
+- **What is hidden stays hidden.** Whatever you pixelate, blur or black out in the
+  editor is burned into the image when you save; the editable version does not
+  contain it any more either. If you had saved the capture before, the state
+  before that stays on your computer as a previous version (*Settings → Save →
+  “Clean up”* removes it).
 - **Error reports only ever reach your clipboard.** The “Copy report” button on
   an error message gathers version, environment and the last log lines when you
   click it. Nothing is sent anywhere; what you do with it is up to you.

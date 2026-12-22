@@ -87,6 +87,9 @@ open /Applications/SaentisShot.app
   Dort steht «jederzeit» – SäntisShot nimmt aber nur auf, wenn du es auslöst.
 - Das Bild liegt danach in der Zwischenablage; ein Klick auf die Vorschau öffnet
   den Editor. SäntisShot läuft im Hintergrund weiter (Symbol neben der Uhr).
+- **Im Editor** zoomst du mit `Strg`+Mausrad (Mac: `Cmd`+Mausrad oder zwei
+  Finger). Farbe, Strichstärke und Schrift gelten auch beim nächsten Bild. Ist
+  beim Beenden etwas nicht gespeichert, fragt SäntisShot nach.
 - **Drucken:** im Editor *Datei → «Drucken …»* (`Strg`+`P`, Mac `Cmd`+`P`).
   Breite Bilder kommen quer aufs Blatt, lange Scrolling-Aufnahmen über mehrere
   Seiten. Auf dem Mac fragt das System beim ersten Drucken, ob SäntisShot nach
@@ -271,6 +274,9 @@ open /Applications/SaentisShot.app
   time" – but SäntisShot only captures when you trigger it.
 - The image is then in your clipboard; a click on the preview opens the editor.
   SäntisShot keeps running in the background (icon next to the clock).
+- **In the editor**, zoom with `Ctrl`+mouse wheel (Mac: `Cmd`+mouse wheel or two
+  fingers). Colour, stroke width and font stay for the next image. If something
+  is not saved when you quit, SäntisShot asks first.
 - **Printing:** in the editor, *File → “Print …”* (`Ctrl`+`P`, Mac `Cmd`+`P`).
   Wide images go onto a landscape sheet, long scrolling captures over several
   pages. On a Mac, the system asks the first time you print whether SäntisShot
